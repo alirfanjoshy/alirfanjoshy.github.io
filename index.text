@@ -9,6 +9,7 @@
 <body>
     <header>
         <nav>
+            <h1>CISC 3610<h1>
             <h1>Al Irfan's Portfolio</h1>
             <ul>
                 <li><a href="#home">Home</a></li>

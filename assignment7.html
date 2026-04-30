@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 7 - Simple Bootstrap Grid Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body {
+            background: linear-gradient(180deg, #f3f7ff, #fff7eb);
+        }
+
+        .hero-box {
+            background: linear-gradient(135deg, #0d6efd, #6ea8fe);
+            color: white;
+            border-radius: 1.5rem;
+        }
+
+        .demo-card {
+            border: 0;
+            border-radius: 1.25rem;
+            box-shadow: 0 1rem 2rem rgba(13, 110, 253, 0.08);
+        }
+    </style>
+</head>
+<body>
+    <main class="container py-4 py-lg-5">
+        <section class="hero-box p-4 p-lg-5 mb-4">
+            <h1 class="display-5 fw-bold">Assignment 7: Simple Bootstrap Page</h1>
+            <p class="lead mb-0">This page demonstrates a simple Bootstrap layout using containers, rows, columns, cards, buttons, and responsive grid behavior.</p>
+        </section>
+
+        <section class="row g-4 mb-4">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card demo-card h-100">
+                    <div class="card-body">
+                        <h2 class="h4">Column One</h2>
+                        <p class="mb-3">This card uses Bootstrap grid classes so it changes size depending on the screen width.</p>
+                        <button class="btn btn-primary">Bootstrap Button</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card demo-card h-100">
+                    <div class="card-body">
+                        <h2 class="h4">Column Two</h2>
+                        <p class="mb-3">On smaller screens, these columns stack. On medium and large screens, they line up in a grid.</p>
+                        <span class="badge text-bg-warning">Responsive Grid</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-12 col-lg-4">
+                <div class="card demo-card h-100">
+                    <div class="card-body">
+                        <h2 class="h4">Column Three</h2>
+                        <p class="mb-3">Bootstrap makes it easier to build pages quickly with ready-made layout and component classes.</p>
+                        <a href="index.html" class="btn btn-outline-primary">Back to Portfolio</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="row g-4">
+            <div class="col-12 col-lg-8">
+                <div class="card demo-card h-100">
+                    <div class="card-body">
+                        <h2 class="h4">Larger Grid Area</h2>
+                        <p>This section spans more columns on large screens. It shows how Bootstrap can divide a page into uneven layout sections while still staying responsive.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-4">
+                <div class="card demo-card h-100">
+                    <div class="card-body">
+                        <h2 class="h4">Smaller Grid Area</h2>
+                        <p>This smaller section sits beside the larger area on bigger screens and stacks underneath on small screens.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "user": {
+    "name": "Guest Learner",
+    "level": "Beginner Explorer",
+    "customSet": "Solar System Starter Pack"
+  },
+  "topics": [
+    {
+      "id": "mercury",
+      "title": "Mercury",
+      "description": "Mercury is the smallest planet in our solar system and the closest one to the Sun. It moves quickly around the Sun and has rocky ground covered with craters.",
+      "imageLabel": "Mercury",
+      "imageAccent": "#9f8a7b",
+      "audioText": "Mercury is the smallest planet in our solar system and the closest one to the Sun.",
+      "facts": [
+        "Mercury has a very short year that lasts only 88 Earth days.",
+        "It has almost no atmosphere to trap heat.",
+        "Its surface looks similar to Earth's Moon."
+      ]
+    },
+    {
+      "id": "venus",
+      "title": "Venus",
+      "description": "Venus is a bright planet wrapped in thick clouds. It is extremely hot because its atmosphere traps heat like a giant blanket.",
+      "imageLabel": "Venus",
+      "imageAccent": "#c87632",
+      "audioText": "Venus is a bright planet with thick clouds and extreme heat.",
+      "facts": [
+        "Venus rotates very slowly.",
+        "It is often called Earth's sister planet because of its similar size.",
+        "Its surface temperature is hotter than Mercury's."
+      ]
+    },
+    {
+      "id": "earth",
+      "title": "Earth",
+      "description": "Earth is the only known planet with liquid water on its surface and life. It has air, oceans, weather, and one natural moon.",
+      "imageLabel": "Earth",
+      "imageAccent": "#2f9cff",
+      "audioText": "Earth is the only known planet with liquid water and life.",
+      "facts": [
+        "About 71 percent of Earth is covered by water.",
+        "Earth's atmosphere protects living things from harmful sunlight.",
+        "It is the third planet from the Sun."
+      ]
+    },
+    {
+      "id": "mars",
+      "title": "Mars",
+      "description": "Mars is known as the red planet because iron in its soil rusts and turns reddish. Scientists study Mars closely because it may have had water long ago.",
+      "imageLabel": "Mars",
+      "imageAccent": "#d95d39",
+      "audioText": "Mars is called the red planet and may have had water in the past.",
+      "facts": [
+        "Mars has the tallest volcano in the solar system, Olympus Mons.",
+        "It has two small moons named Phobos and Deimos.",
+        "Robots have explored Mars to search for clues about ancient life."
+      ]
+    },
+    {
+      "id": "jupiter",
+      "title": "Jupiter",
+      "description": "Jupiter is the largest planet in the solar system. It is a gas giant with swirling storms, colorful cloud bands, and many moons.",
+      "imageLabel": "Jupiter",
+      "imageAccent": "#d8a068",
+      "audioText": "Jupiter is the largest planet in the solar system and is famous for its giant storms.",
+      "facts": [
+        "The Great Red Spot is a giant storm that has lasted for many years.",
+        "Jupiter has dozens of moons, including Ganymede.",
+        "It is mostly made of hydrogen and helium."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 8 - Bootstrap Resume</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body {
+            background: linear-gradient(180deg, #f6f8fc, #eef4ff 52%, #fff8ee);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0d3b66, #1d5f9d 55%, #f4a261);
+            color: white;
+            border-radius: 1.5rem;
+        }
+
+        .section-card {
+            border: 0;
+            border-radius: 1.25rem;
+            box-shadow: 0 1rem 2rem rgba(13, 59, 102, 0.08);
+        }
+
+        .badge-skill {
+            background-color: #d9ebff;
+            color: #0d3b66;
+        }
+
+        .carousel-item img {
+            height: 340px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#resumeNav" data-bs-smooth-scroll="true" tabindex="0">
+    <nav id="resumeNav" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#top">Assignment 8 Resume</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarLinks" aria-controls="navbarLinks" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarLinks">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#summary">Summary</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#honors">Honors</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="top" class="container py-4 py-lg-5">
+        <section class="hero p-4 p-lg-5 mb-4">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-8">
+                    <p class="text-uppercase small mb-2">Bootstrap Resume Project</p>
+                    <h1 class="display-4 fw-bold mb-3">Al Irfan</h1>
+                    <p class="lead mb-4">Aspiring web developer and computer science student focused on building clean interfaces, interactive projects, and educational web experiences.</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge rounded-pill text-bg-light">Brooklyn, New York</span>
+                        <span class="badge rounded-pill text-bg-light">al.irfan.joshy01@gmail.com</span>
+                        <span class="badge rounded-pill text-bg-light">646-732-0515</span>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card section-card">
+                        <div class="card-body">
+                            <h2 class="h5">Contact Info</h2>
+                            <p class="mb-2"><strong>Email:</strong> al.irfan.joshy01@gmail.com</p>
+                            <p class="mb-2"><strong>Phone:</strong> 646-732-0515</p>
+                            <p class="mb-0"><strong>Portfolio:</strong> alirfanjoshy.github.io</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="summary" class="card section-card mb-4">
+            <div class="card-body p-4">
+                <h2 class="h3 mb-3">Summary</h2>
+                <p class="mb-0">Computer and Information Science student with experience building portfolio sites, JavaScript-based interactive assignments, canvas graphics, multimedia web pages, and Progressive Web Apps. Interested in front-end development, UI design, and practical educational software.</p>
+            </div>
+        </section>
+
+        <section id="education" class="card section-card mb-4">
+            <div class="card-body p-4">
+                <h2 class="h3 mb-3">Education</h2>
+                <div class="row g-3">
+                    <div class="col-md-8">
+                        <h3 class="h5 mb-1">Brooklyn College</h3>
+                        <p class="mb-1">Bachelor of Science in Computer and Information Science</p>
+                        <p class="text-body-secondary mb-0">Coursework includes web development, programming, and software projects.</p>
+                    </div>
+                    <div class="col-md-4 text-md-end">
+                        <p class="mb-0 fw-semibold">Current Student</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="card section-card mb-4">
+            <div class="card-body p-4">
+                <h2 class="h3 mb-3">Experience</h2>
+                <div class="mb-4">
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <h3 class="h5 mb-1">Academic Web Projects</h3>
+                        <span class="text-body-secondary">2025 - Present</span>
+                    </div>
+                    <p class="mb-2">Designed and developed course assignments using HTML, CSS, JavaScript, canvas, multimedia APIs, and responsive layouts.</p>
+                    <ul class="mb-0">
+                        <li>Created an interactive cartoon scene using HTML canvas and JavaScript.</li>
+                        <li>Built a multimedia dictionary with speech synthesis and dynamic sentence display.</li>
+                        <li>Developed a Progressive Web App with JSON data, a manifest, and offline support.</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between">
+                        <h3 class="h5 mb-1">Personal Portfolio Development</h3>
+                        <span class="text-body-secondary">Ongoing</span>
+                    </div>
+                    <p class="mb-0">Maintained a personal portfolio site to organize projects, present coursework, and practice stronger visual design and navigation structure.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="card section-card mb-4">
+            <div class="card-body p-4">
+                <h2 class="h3 mb-3">Skills</h2>
+                <div class="d-flex flex-wrap gap-2">
+                    <span class="badge badge-skill rounded-pill p-2">HTML5</span>
+                    <span class="badge badge-skill rounded-pill p-2">CSS3</span>
+                    <span class="badge badge-skill rounded-pill p-2">JavaScript</span>
+                    <span class="badge badge-skill rounded-pill p-2">Bootstrap</span>
+                    <span class="badge badge-skill rounded-pill p-2">Java</span>
+                    <span class="badge badge-skill rounded-pill p-2">Python</span>
+                    <span class="badge badge-skill rounded-pill p-2">SQL</span>
+                    <span class="badge badge-skill rounded-pill p-2">Git</span>
+                    <span class="badge badge-skill rounded-pill p-2">Responsive Design</span>
+                    <span class="badge badge-skill rounded-pill p-2">PWA Basics</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="card section-card mb-4">
+            <div class="card-body p-4">
+                <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-center mb-3">
+                    <h2 class="h3 mb-3 mb-lg-0">Portfolio Highlights</h2>
+                    <a href="index.html" class="btn btn-outline-primary">Back to Main Portfolio</a>
+                </div>
+
+                <div id="projectCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner rounded-4">
+                        <div class="carousel-item active">
+                            <img src="city.jpg" class="d-block w-100" alt="Portfolio homepage preview">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h3>Portfolio Website</h3>
+                                <p>Responsive portfolio homepage that organizes assignments and project links.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="journal1.jpg" class="d-block w-100" alt="Project preview image">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h3>Interactive Course Projects</h3>
+                                <p>Projects involving JavaScript interaction, multimedia, and interface design.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="profile.jpg" class="d-block w-100" alt="Profile image">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h3>Progressive Web App Work</h3>
+                                <p>JSON-driven learning tools with installable and offline-ready features.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#projectCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 bg-light">
+                            <div class="card-body">
+                                <h3 class="h5">Cartoon Scene</h3>
+                                <p class="mb-0">Canvas-based drawing and animation work built with JavaScript.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 bg-light">
+                            <div class="card-body">
+                                <h3 class="h5">Multimedia Dictionary</h3>
+                                <p class="mb-0">Speech-enabled word and sentence learning interface using the Web Speech API.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 bg-light">
+                            <div class="card-body">
+                                <h3 class="h5">Solar System Explorer</h3>
+                                <p class="mb-0">A Progressive Web App with JSON topics, install behavior, and offline support.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="honors" class="card section-card mb-4">
+            <div class="card-body p-4">
+                <h2 class="h3 mb-3">Activities & Honors</h2>
+                <ul class="mb-0">
+                    <li>Built multiple course-based projects demonstrating growth in front-end development.</li>
+                    <li>Maintained a personal portfolio to present academic and creative work.</li>
+                    <li>Practiced responsive design, UI structure, and interactive web features across assignments.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

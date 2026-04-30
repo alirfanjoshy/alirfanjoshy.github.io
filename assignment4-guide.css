@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fb;
+    color: #1f2a3d;
+}
+
+.guide-page {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 32px 20px 48px;
+}
+
+h1 {
+    color: #0f3b74;
+}
+
+.guide-card {
+    background: white;
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 12px 28px rgba(17, 39, 74, 0.08);
+}
+
+pre {
+    background: #10203d;
+    color: #f2f6ff;
+    padding: 16px;
+    border-radius: 14px;
+    overflow-x: auto;
+}
+
+ul {
+    line-height: 1.7;
+}
+
+a {
+    color: #0f62c9;
+}

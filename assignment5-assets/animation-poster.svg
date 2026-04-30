@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#dceeff"/>
+  <rect y="510" width="1280" height="210" fill="#ffd9a3"/>
+  <circle cx="1040" cy="130" r="56" fill="#ffcf5f"/>
+  <path d="M0 470c120-48 240-48 360 0s240 48 360 0 240-48 360 0 240 48 200 0v250H0z" fill="#8bcf87"/>
+  <rect x="140" y="250" width="300" height="170" rx="24" fill="#ffffff" opacity=".82"/>
+  <text x="182" y="320" font-family="Arial, sans-serif" font-size="42" fill="#23324a">Add your Wick</text>
+  <text x="182" y="374" font-family="Arial, sans-serif" font-size="42" fill="#23324a">animation video</text>
+  <circle cx="910" cy="430" r="54" fill="#ef7d32"/>
+  <circle cx="990" cy="390" r="36" fill="#6ca6ff"/>
+  <circle cx="1060" cy="445" r="46" fill="#ff6f91"/>
+</svg>

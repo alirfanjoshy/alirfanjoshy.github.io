@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background:
+        radial-gradient(circle at top right, rgba(255, 208, 112, 0.35), transparent 28%),
+        linear-gradient(180deg, #08111f, #13213b 55%, #1f3058);
+    color: #f6f8fc;
+}
+
+.promo-page {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 40px 24px 56px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 32px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: #ffcb6b;
+    font-size: 0.8rem;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    margin: 0 0 16px;
+}
+
+.lead {
+    font-size: 1.08rem;
+    line-height: 1.7;
+    max-width: 620px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.primary-btn,
+.secondary-btn {
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.primary-btn {
+    background: #ff9a3c;
+    color: #0a1527;
+}
+
+.secondary-btn {
+    background: rgba(255, 255, 255, 0.12);
+    color: #f6f8fc;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.hero-preview img,
+.shot-grid img {
+    width: 100%;
+    display: block;
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.info-grid,
+.shot-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.shot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.info-card,
+.screenshots,
+.deliverables {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    backdrop-filter: blur(12px);
+}
+
+.info-card {
+    padding: 24px;
+}
+
+.screenshots,
+.deliverables {
+    padding: 28px;
+    margin-top: 28px;
+}
+
+.screenshots h2,
+.deliverables h2,
+.info-card h2 {
+    margin-top: 0;
+}
+
+.screenshots figcaption {
+    margin-top: 10px;
+    color: rgba(246, 248, 252, 0.82);
+}
+
+.deliverables ul {
+    margin: 0;
+    padding-left: 20px;
+    line-height: 1.7;
+}
+
+.back-home {
+    margin-top: 26px;
+}
+
+.back-home a {
+    color: #ffcb6b;
+}
+
+@media (max-width: 900px) {
+    .hero,
+    .info-grid,
+    .shot-grid {
+        grid-template-columns: 1fr;
+    }
+}

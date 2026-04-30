@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 3 - Multimedia Dictionary</title>
+    <link rel="stylesheet" href="assignment3.css">
+</head>
+<body>
+    <main class="dictionary-page">
+        <div class="dictionary-card">
+            <h1>Assignment 3: The Multimedia Dictionary</h1>
+            <p class="intro">Select a word to hear it spoken and to display a matching sentence for early learners.</p>
+
+            <section class="control-section">
+                <label for="wordSelect">Word Selection</label>
+                <div class="control-row">
+                    <select id="wordSelect" onchange="syncDictionary()">
+                        <option value="">-- Select a Word --</option>
+                        <option value="Apple" data-sentence="The apple is red and sweet.">Apple</option>
+                        <option value="Dog" data-sentence="The dog runs fast in the park.">Dog</option>
+                        <option value="Book" data-sentence="I read a book before bed.">Book</option>
+                        <option value="Sun" data-sentence="The sun shines brightly today.">Sun</option>
+                        <option value="Ball" data-sentence="The ball bounced across the floor.">Ball</option>
+                    </select>
+                    <button onclick="speakSelectedWord()">Speak Word</button>
+                </div>
+            </section>
+
+            <section class="control-section">
+                <label for="sentenceDisplay">Sentence Display</label>
+                <div class="control-row">
+                    <textarea id="sentenceDisplay" readonly placeholder="The sentence will appear here."></textarea>
+                    <button onclick="speakSentence()">Speak Sentence</button>
+                </div>
+            </section>
+
+            <a href="index.html" class="back-link">Back to Portfolio</a>
+        </div>
+    </main>
+
+    <script src="assignment3.js"></script>
+</body>
+</html>

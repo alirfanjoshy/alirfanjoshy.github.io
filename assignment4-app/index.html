@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Explorer</title>
+    <meta name="theme-color" content="#10254b">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app-shell">
+        <header class="app-header">
+            <div>
+                <p class="kicker">Educational PWA</p>
+                <h1>Solar System Explorer</h1>
+                <p class="subtext">Pick a topic and learn from a custom JSON-powered lesson set.</p>
+            </div>
+            <div class="header-actions">
+                <button id="installButton" class="install-btn" hidden>Install App</button>
+                <span id="statusBadge" class="status-badge">Loading...</span>
+            </div>
+        </header>
+
+        <section class="panel-layout">
+            <aside class="panel side-panel">
+                <h2>Topics</h2>
+                <label for="topicSelect">Choose a lesson</label>
+                <select id="topicSelect">
+                    <option value="">Loading topics...</option>
+                </select>
+                <button id="playAudioButton" class="action-btn">Play Narration</button>
+                <div class="user-card">
+                    <p class="mini-label">Learner Profile</p>
+                    <p id="userProfile">Guest learner</p>
+                </div>
+            </aside>
+
+            <section class="panel content-panel">
+                <div id="imagePanel" class="topic-image">
+                    <span id="imageLabel">Select a topic</span>
+                </div>
+                <div class="lesson-copy">
+                    <h2 id="topicTitle">Choose a topic to begin</h2>
+                    <p id="topicDescription">The lesson content will appear here after you choose a topic from the menu.</p>
+                    <ul id="factList"></ul>
+                </div>
+            </section>
+        </section>
+
+        <footer class="app-footer">
+            <a href="../assignment4.html">Back to Promo Page</a>
+        </footer>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

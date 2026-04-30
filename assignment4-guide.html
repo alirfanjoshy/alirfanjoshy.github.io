@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 4 Guide</title>
+    <link rel="stylesheet" href="assignment4-guide.css">
+</head>
+<body>
+    <main class="guide-page">
+        <h1>Assignment 4 Documentation</h1>
+
+        <section class="guide-card">
+            <h2>User Guide</h2>
+            <p>Open the app, choose a topic from the dropdown menu, and the lesson card updates automatically with the title, description, facts, and audio narration. Use the narration button to hear the selected lesson. If your browser supports installation, the install button will appear after the page loads.</p>
+        </section>
+
+        <section class="guide-card">
+            <h2>Features</h2>
+            <ul>
+                <li>JSON-driven topic menu and lesson content.</li>
+                <li>Installable Progressive Web App with a web app manifest.</li>
+                <li>Offline caching through a service worker.</li>
+                <li>Speech narration for each lesson.</li>
+                <li>Responsive layout for phones, tablets, and desktops.</li>
+            </ul>
+        </section>
+
+        <section class="guide-card">
+            <h2>Installation Process</h2>
+            <p>Visit the app page at <a href="assignment4-app/index.html">Solar System Explorer</a>. On supported browsers, click the install button in the app header. If the button is hidden, open the browser menu and choose the install option. After installation, the app can launch from your home screen or app list.</p>
+        </section>
+
+        <section class="guide-card">
+            <h2>Programmer Guide</h2>
+            <p>To add a new custom learning set, edit <code>assignment4-app/data/topics.json</code>. Add a new object inside the <code>topics</code> array and include these fields: <code>id</code>, <code>title</code>, <code>description</code>, <code>imageLabel</code>, <code>imageAccent</code>, <code>audioText</code>, and <code>facts</code>.</p>
+            <pre><code>{
+  "id": "neptune",
+  "title": "Neptune",
+  "description": "Neptune is a cold blue planet far from the Sun.",
+  "imageLabel": "Neptune",
+  "imageAccent": "#4ca7ff",
+  "audioText": "Neptune is a cold blue planet far from the Sun.",
+  "facts": [
+    "Neptune is the eighth planet from the Sun.",
+    "It has very strong winds."
+  ]
+}</code></pre>
+            <p>The dropdown menu is generated automatically from the JSON file, so no HTML changes are needed when you add a topic.</p>
+        </section>
+
+        <p><a href="assignment4.html">Back to Assignment 4 Promo Page</a></p>
+    </main>
+</body>
+</html>

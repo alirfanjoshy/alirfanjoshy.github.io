@@ -125,7 +125,7 @@ button#viewProjectsBtn:hover {
 
 #assignments {
     padding: 60px 20px;
-    background: linear-gradient(120deg, #FF6347, #FFD700);
+    background: linear-gradient(120deg, #FF6347, #FFD700 48%, #8A2BE2);
     color: white;
     animation: fadeIn 1.5s ease-in-out;
 }
@@ -144,12 +144,24 @@ button#viewProjectsBtn:hover {
 }
 
 .assignment-card {
-    background: rgba(255, 255, 255, 0.15);
+    background: linear-gradient(135deg, #8A2BE2, #FF6347);
     border-radius: 16px;
     padding: 24px;
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
-    backdrop-filter: blur(4px);
+    border: 2px solid rgba(255, 255, 255, 0.35);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.assignment-card:nth-child(2n) {
+    background: linear-gradient(135deg, #008080, #32CD32);
+}
+
+.assignment-card:nth-child(3n) {
+    background: linear-gradient(135deg, #FF6347, #FFD700);
+}
+
+.assignment-card:nth-child(4n) {
+    background: linear-gradient(135deg, #4169E1, #8A2BE2);
 }
 
 .assignment-card-link {
